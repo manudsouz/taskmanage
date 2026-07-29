@@ -1,0 +1,20 @@
+:body{
+    margin:0;
+    background:#f4f4f4;
+}
+
+input,
+textarea,
+select{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+}
+
+button{
+    padding:10px 20px;
+    cursor:pointer;
+    background:#0077ff;
+    color:white;
+    border:none;
+}
